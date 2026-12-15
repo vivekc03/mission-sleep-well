@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mission Sleep Well</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mission Sleep Well is a personal, single-user tool that reads its owner's own Google Health sleep data to time a wake alarm about seven hours after sleep onset.">
+<style>
+  :root{--bg:#0b1020;--panel:#121a33;--ink:#e8ecf8;--muted:#9aa6c6;--accent:#7aa2ff;--line:#223056;--radius:16px}
+  *{box-sizing:border-box}html{scroll-behavior:smooth}
+  body{margin:0;background:radial-gradient(1200px 600px at 70% -10%,#1a2347 0,var(--bg) 55%);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px}
+  header.nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px}
+  .dot{width:26px;height:26px;border-radius:50%;background:linear-gradient(140deg,#8fb0ff,#4b67c9);box-shadow:0 0 22px rgba(122,162,255,.5)}
+  .nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:18px}.nav a:hover{color:var(--ink)}
+  .hero{padding:48px 0 30px}h1{font-size:40px;line-height:1.1;margin:0 0 14px}
+  .lede{font-size:19px;color:var(--muted);margin:0 0 26px;max-width:60ch}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin:16px 0}
+  h3{font-size:16px;margin:20px 0 6px;color:var(--accent)}p{margin:10px 0}
+  .pill{display:inline-block;font-size:12px;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:4px 11px;margin-bottom:18px}
+  a.inline{color:var(--accent)}
+  footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);margin-top:44px;padding:22px 0 50px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="nav">
+    <div class="brand"><span class="dot"></span> Mission Sleep Well</div>
+    <nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a></nav>
+  </header>
+
+  <section class="hero">
+    <span class="pill">Personal project &middot; single user</span>
+    <h1>Wake at the right moment.</h1>
+    <p class="lede">Mission Sleep Well is a personal tool that reads its owner's own
+      sleep data and times a gentle wake alarm about seven hours after they actually
+      fell asleep &mdash; so the morning lands on a lighter point in the sleep cycle, not a mid-cycle jolt.</p>
+  </section>
+
+  <div class="card">
+    <h3>What it does</h3>
+    <p>Each night it reads the owner's sleep onset from Google Health, adds a target
+      sleep duration, and sets a single native Smart Wake alarm on the owner's own
+      fitness band. It only reads data and only sets one dedicated alarm.</p>
+    <h3>Who it's for</h3>
+    <p>One person: its owner. It is not a commercial product, has no accounts, and
+      collects nothing from anyone else.</p>
+    <h3>Privacy</h3>
+    <p>Read the full <a class="inline" href="privacy.html">privacy policy</a>.</p>
+  </div>
+
+  <footer>
+    Mission Sleep Well &mdash; a personal sleep-timing project. No accounts, no tracking, no third-party data sharing.
+  </footer>
+</div>
+</body>
+</html>
